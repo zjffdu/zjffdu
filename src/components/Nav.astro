@@ -1,0 +1,27 @@
+---
+const links = [
+  { label: 'Open Source', href: '#open-source' },
+  { label: 'Experience', href: '#experience' },
+  { label: 'Contact', href: '#contact' },
+];
+---
+
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur border-b border-gray-100">
+  <div class="max-w-4xl mx-auto px-6 h-14 flex items-center justify-between">
+    <a href="#" class="font-semibold text-gray-900 hover:text-gray-600 transition-colors">
+      Jeff Zhang
+    </a>
+    <ul class="flex gap-6">
+      {links.map(link => (
+        <li>
+          <a
+            href={link.href}
+            class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
+          >
+            {link.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</nav>

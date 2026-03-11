@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Hero from '../components/Hero.astro';
+import OpenSource from '../components/OpenSource.astro';
+import Experience from '../components/Experience.astro';
+import Social from '../components/Social.astro';
+---
+
+<Layout>
+  <Nav />
+  <main>
+    <Hero />
+    <OpenSource />
+    <Experience />
+    <Social />
+  </main>
+  <footer class="py-8 px-6 text-center text-sm text-gray-400 border-t border-gray-100">
+    <p>© {new Date().getFullYear()} Jeff Zhang</p>
+  </footer>
+</Layout>
